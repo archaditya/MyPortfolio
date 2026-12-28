@@ -108,8 +108,8 @@ const sideProjects = [
     name: "AI Engineering Playground",
     desc: "A modular Next.js 15 cohort workspace: one dashboard, one page per GenAI assignment — persona chat, multi-LLM voting, RAG chat, tool calling, memory agents, and MCP protocol integrations.",
     stack: ["Next.js 15", "TypeScript", "OpenAI SDK", "Anthropic SDK", "LangChain"],
-    link: "https://ai-playground.archadi.dev",
-    linkLabel: "Live Demo",
+    link: "https://github.com/archaditya/ai-playground",
+    linkLabel: "Source Code",
     badge: "Interactive",
   },
   {
